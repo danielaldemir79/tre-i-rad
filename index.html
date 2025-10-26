@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tre i Rad</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="game-container">
+    <h1>Tre i Rad</h1>
+
+    <div class="game-info">
+      <div class="current-player">
+        Nuvarande spelare: <span id="current-player">X</span>
+      </div>
+      <div class="score">
+        <span class="score-item">X: <span id="score-x">0</span></span>
+        <span class="score-item">O: <span id="score-o">0</span></span>
+      </div>
+    </div>
+
+    <div class="game-board" id="game-board">
+      <div class="cell" data-cell="0"></div>
+      <div class="cell" data-cell="1"></div>
+      <div class="cell" data-cell="2"></div>
+      <div class="cell" data-cell="3"></div>
+      <div class="cell" data-cell="4"></div>
+      <div class="cell" data-cell="5"></div>
+      <div class="cell" data-cell="6"></div>
+      <div class="cell" data-cell="7"></div>
+      <div class="cell" data-cell="8"></div>
+    </div>
+
+    <div class="game-status" id="game-status"></div>
+
+    <div class="game-controls">
+      <button id="reset-btn" class="btn">Nytt Spel</button>
+      <button id="reset-score-btn" class="btn secondary">Nollställ Poäng</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
